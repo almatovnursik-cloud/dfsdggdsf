@@ -1,0 +1,111 @@
+:root {
+  --bg: #ffffff;
+  --muted: #555555;
+  --accent: #3366cc;
+  --infobox: #f8f9fa;
+  --border: #dcdcdc;
+}
+
+/* Базовый стиль */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  margin: 0;
+  padding: 24px;
+  background: var(--bg);
+  color: #111;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+header h1 {
+  font-size: 28px;
+  margin: 6px 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+/* Макет */
+.layout {
+  display: flex;
+  gap: 24px;
+}
+
+main {
+  flex: 1;
+}
+
+/* Инфобокс */
+.infobox {
+  width: 300px;
+  background: var(--infobox);
+  border: 1px solid var(--border);
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.infobox img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.key {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.value {
+  margin-bottom: 8px;
+}
+
+/* Заголовки */
+h2 {
+  margin-top: 22px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 6px;
+}
+
+/* Оглавление */
+.toc {
+  background: #fbfbfb;
+  border: 1px solid var(--border);
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.toc a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Футер */
+footer {
+  margin-top: 32px;
+  font-size: 13px;
+  color: var(--muted);
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+}
+
+/* Адаптив */
+@media (max-width: 840px) {
+  .layout {
+    flex-direction: column;
+  }
+  .infobox {
+    width: 100%;
+  }
+}
